@@ -1,5 +1,7 @@
 data.json
 data.tmp
+banking.sqlite3*
+*.db
 __pycache__/
 *.py[cod]
 .venv/
